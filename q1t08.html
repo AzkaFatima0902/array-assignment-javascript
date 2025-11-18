@@ -1,0 +1,62 @@
+<!DOCTYPE html>  
+<html lang="en"> 
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>JavaScript Array Solutions</title>  
+    </head>  
+<body>  <h1>JavaScript Array Exercise Solutions</h1>  
+
+<script>  
+    // Use document.write() to output results to the browser  
+      
+    // Question 1: Declare an empty array using JS literal notation  
+    let studentNamesLiteral = [];  
+
+    // Question 2: Declare an empty array using JS object notation  
+    let studentNamesObject = new Array();  
+
+    // Question 3: Declare and initialize a strings array  
+    let stringArray = ["apple", "banana", "orange"];  
+
+    // Question 4: Declare and initialize a numbers array  
+    let numbersArray = [10, 20, 30, 40];  
+
+    // Question 5: Declare and initialize a boolean array  
+    let booleanArray = [true, false, true];  
+
+    // Question 6: Declare and initialize a mixed array  
+    let mixedArray = ["Hello", 123, true, null, undefined];  
+
+    // Question 7: Store and display education qualifications  
+    document.write("<h2>Question 7: Qualifications</h2>");  
+    let qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M. Phil.", "PhD"];  
+      
+    document.write("<ol>");  
+    for (let i = 0; i < qualifications.length; i++) {  
+        document.write("<li>" + qualifications[i] + "</li>");  
+    }  
+    document.write("</ol>");  
+
+    document.write("<hr>");  
+
+    // Question 8: Student scores and percentages  
+    document.write("<h2>Question 8: Student Scores</h2>");  
+    let students = ["Michael", "John", "Tony"];  
+    let scores = [320, 230, 480];  
+    const totalMarks = 500;  
+
+    for (let i = 0; i < students.length; i++) {  
+        let percentage = (scores[i] / totalMarks) * 100;  
+        document.write(  
+            "Score of " + students[i] + " is " + scores[i] + ". " +  
+            "Percentage: " + percentage + "%<br>"  
+        );  
+    }  
+
+    document.write("<hr>");  
+
+    </script>
+
+</body>  
+</html>

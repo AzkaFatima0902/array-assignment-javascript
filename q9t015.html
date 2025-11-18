@@ -1,0 +1,131 @@
+    <!DOCTYPE html>  
+<html lang="en"> 
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>JavaScript Array Solutions</title>  
+    </head>  
+<body>  <h1>JavaScript Array Exercise Solutions</h1>  
+
+<script>
+    
+    // Question 9: Array with color names  
+    document.write("<h2>Question 9: Color Array Manipulation</h2>");  
+      
+    // Note: The script will pause here to ask for your input for Q9  
+      
+    // Initialize  
+    let colors = ["Red", "Green", "Blue"];  
+    document.write("<b>Original Array:</b> " + colors.join(", ") + "<br><br>");  
+
+    // a. Add color to the beginning  
+    let colorToStart = prompt("Question 9a: Enter a color to add to the beginning:");  
+    colors.unshift(colorToStart);  
+    document.write("<b>a. After adding to beginning:</b> " + colors.join(", ") + "<br>");  
+
+    // b. Add color to the end  
+    let colorToEnd = prompt("Question 9b: Enter a color to add to the end:");  
+    colors.push(colorToEnd);  
+    document.write("<b>b. After adding to end:</b> " + colors.join(", ") + "<br>");  
+
+    // c. Add two more colors to the beginning  
+    colors.unshift("Yellow", "Orange");  
+    document.write("<b>c. After adding two to beginning:</b> " + colors.join(", ") + "<br>");  
+
+    // d. Delete the first color  
+    colors.shift();  
+    document.write("<b>d. After deleting first color:</b> " + colors.join(", ") + "<br>");  
+
+    // e. Delete the last color  
+    colors.pop();  
+    document.write("<b>e. After deleting last color:</b> " + colors.join(", ") + "<br>");  
+
+    // f. Add color at a specific index  
+    let addIndex = +prompt("Question 9f: At which index do you want to add a color?");  
+    let addColor = prompt("Question 9f: What color do you want to add?");  
+    colors.splice(addIndex, 0, addColor);  
+    document.write("<b>f. After adding at index " + addIndex + ":</b> " + colors.join(", ") + "<br>");  
+
+    // g. Delete colors from a specific index  
+    let deleteIndex = +prompt("Question 9g: From which index do you want to delete color(s)?");  
+    let deleteCount = +prompt("Question 9g: How many colors do you want to delete?");  
+    colors.splice(deleteIndex, deleteCount);  
+    document.write("<b>g. After deleting " + deleteCount + " from index " + deleteIndex + ":</b> " + colors.join(", ") + "<br>");  
+
+    document.write("<hr>");  
+
+    // Question 10: Sort student scores  
+    document.write("<h2>Question 10: Sorting Scores</h2>");  
+    let studentScores = [320, 230, 480, 120];  
+    document.write("Scores of Students: " + studentScores.join(",") + "<br>");  
+      
+    // Sort numerically in ascending order  
+    studentScores.sort(function(a, b) {  
+        return a - b;  
+    });  
+      
+    document.write("Ordered Scores of Students: " + studentScores.join(",") + "<br>");  
+      
+    document.write("<hr>");  
+
+    // Question 11: Copy array elements  
+    document.write("<h2>Question 11: Cities List</h2>");  
+    let cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];  
+    document.write("Cities list: <br>" + cities.join(",") + "<br><br>");  
+
+    // Copy "Islamabad" and "Quetta" (index 2 and 3)  
+    // .slice(startIndex, endIndex) - endIndex is not included  
+    let selectedCities = cities.slice(2, 4);  
+      
+    document.write("Selected cities list: <br>" + selectedCities.join(",") + "<br>");  
+
+    document.write("<hr>");  
+
+    // Question 12: Create a single string from an array  
+    document.write("<h2>Question 12: Array to String</h2>");  
+    var arr = ["This", "is", "my", "cat"];  
+    document.write("Array: <br>" + arr.join(",") + "<br><br>");  
+      
+    let singleString = arr.join(" ");  
+    document.write("String: <br>" + singleString + "<br>");  
+
+    document.write("<hr>");  
+
+    // Question 13: FIFO (First In, First Out)  
+    document.write("<h2>Question 13: FIFO (Queue)</h2>");  
+    let fifoArray = ["keyboard", "mouse", "printer", "monitor"];  
+    document.write("Devices: <br>" + fifoArray.join(",") + "<br><br>");  
+
+    document.write("Out: <br>" + fifoArray.shift() + "<br>");  
+    document.write("Out: <br>" + fifoArray.shift() + "<br>");  
+    document.write("Out: <br>" + fifoArray.shift() + "<br>");  
+    document.write("Out: <br>" + fifoArray.shift() + "<br>");  
+      
+    document.write("<hr>");  
+      
+    // Question 14: LIFO (Last In, First Out)  
+    document.write("<h2>Question 14: LIFO (Stack)</h2>");  
+    let lifoArray = ["keyboard", "mouse", "printer", "monitor"];  
+    document.write("Devices: <br>" + lifoArray.join(",") + "<br><br>");  
+
+    document.write("Out: <br>" + lifoArray.pop() + "<br>");  
+    document.write("Out: <br>" + lifoArray.pop() + "<br>");  
+    document.write("Out: <br>" + lifoArray.pop() + "<br>");  
+    document.write("Out: <br>" + lifoArray.pop() + "<br>");  
+      
+    document.write("<hr>");  
+
+    // Question 15: Dropdown/select menu  
+    document.write("<h2>Question 15: Phone Manufacturers Dropdown</h2>");  
+    let manufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];  
+      
+    document.write('<select>');  
+    for (let i = 0; i < manufacturers.length; i++) {  
+        document.write('<option value="' + manufacturers[i] + '">' + manufacturers[i] + '</option>');  
+    }  
+    document.write('</select>');  
+      
+</script>
+
+</body>  
+</html>
